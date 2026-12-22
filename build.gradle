@@ -11,14 +11,14 @@ plugins {
 }
 
 group = 'com.redislabs.ycsb'
-version = '2.0.2'
+version = '2.0.3'
 
 repositories {
     mavenCentral()
 }
 
 dependencies {
-    implementation 'com.codelry.util.ycsb:ycsb-core:0.18.6'
+    implementation 'com.codelry.util.ycsb:ycsb-core:0.18.9'
     implementation 'com.codelry.util:restfull-core:1.0.2'
     implementation 'io.lettuce:lettuce-core:7.6.0.RELEASE'
     implementation 'org.apache.commons:commons-pool2:2.12.1'
